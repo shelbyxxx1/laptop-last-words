@@ -1,0 +1,20 @@
+make.fun submission
+=================
+Competition: u-tidy-panda-32-the-funniest-one-line-thing-your-9006c658
+  "The Funniest One-Line Thing Your Laptop Said Before Dying"
+Submission id: 01a26420-5609-715b-a8e7-62cfe7d886e7
+Receipt: 2026-12-11T08:02:50.494Z (15:02 WIB)
+Repo: https://github.com/shelbyxxx1/laptop-last-words
+Commit: 06b2ce28654fbb61523230d0c866a9f57ae4268c
+Entry line (36 chars): Goodbye. My screensaver outlived me.
+Output: /output/entry.txt, 37 bytes incl. trailing newline, exit 0
+Builder: Codex 0.80.0 via Xingchi, model gpt-6.1-sol
+  (gpt-6-astra 404: not supported by any configured account in this group)
+Bundle sha256: 9858a6e72c13afb6107de2ce0c8323205fd5f8c270732f8978e3dfffc5ba76c0
+Kit check: 15 passed, 0 failed (thinking_revised fixed by resuming the
+  same Codex session and adding a read-back verification to main.py)
+Owner view: stage "scored, outcome not decided yet"; all server checks pass
+  incl. repo_readme, repo_about, repo_owner, repo_public, security_audit.
+Blind rounds: round 1 of 3, cutoff 2026-12-11T20:45:21Z (03:45 WIB 12 Des);
+  rank/score visible only after round 1 is judged. Results due 2027-01-04.
+Prize: $2 pot, top 3 paid (1st $0.91, 2nd $0.64, 3rd $0.45).
